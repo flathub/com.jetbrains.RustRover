@@ -77,8 +77,8 @@ modules:
         strip-components: 0
         only-arches:
           - x86_64
-        url: https://download.jetbrains.com/rustrover/RustRover-2026.3.1.1.tar.gz
-        sha256: fdc47941292bcda56ff6e1f165ae1f8bab70b3e34803d3a0e9ab144a15216ad6
+        url: https://download.jetbrains.com/rustrover/RustRover-2026.3.2.tar.gz
+        sha256: 6ad687d620a489a6a7cded70f035811896796028e035a0559c23e730e9e1280c
         x-checker-data:
           type: jetbrains
           code: RR
@@ -87,8 +87,8 @@ modules:
         strip-components: 0
         only-arches:
           - aarch64
-        url: https://download.jetbrains.com/rustrover/RustRover-2026.3.1.1-aarch64.tar.gz
-        sha256: 7ad87ac25a4ac9f41e6d2ab34e08d4096bd69ad5125d5ecd05e67229060e0fdc
+        url: https://download.jetbrains.com/rustrover/RustRover-2026.3.2-aarch64.tar.gz
+        sha256: e403338f6d9d0f4408479bd1837af7947b18a8c0e1f6a06d0db45204f6a9f13a
         x-checker-data:
           type: jetbrains
           code: RR

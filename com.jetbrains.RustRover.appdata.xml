@@ -43,6 +43,10 @@
     <control>pointing</control>
   </supports>
   <releases>
+    <release version="2026.3.2" date="2026-12-08">
+      <url type="details">https://youtrack.jetbrains.com/articles/RUST-A-448</url>
+      <description></description>
+    </release>
     <release version="2026.3.1.1" date="2026-11-24">
       <url type="details">https://youtrack.jetbrains.com/articles/RUST-A-440</url>
       <description>
