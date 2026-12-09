@@ -43,6 +43,43 @@
     <control>pointing</control>
   </supports>
   <releases>
+    <release version="2026.3.2" date="2026-12-08">
+      <url type="details">https://youtrack.jetbrains.com/articles/RUST-A-448</url>
+      <description>
+        <p>
+          RustRover 2026.3.2 is here with smoother code navigation and fewer false positives.
+          Go to declaration works more reliably with macro-generated code, and Find Usages gets a performance improvement. This update also includes fixes for many false positives
+        </p>
+        <p>Changes in 2026.3.2:</p>
+        <ul>
+          <li>Add option for simplified splash screen</li>
+          <li>"Rename project" action also renames project in dependencies</li>
+          <li>"Go to declaration" can now be used on types in derive attributes</li>
+          <li>"Go to declaration" can now be used on types in serde attributes</li>
+          <li>"Go to declaration" now jumps to generated function instead of macro definition in macro-generated spans</li>
+          <li>Fix: Rust plugin freezes during "Inspect Code"</li>
+          <li>Fix: Find usages searches in the whole project rather than in reverse dependencies</li>
+          <li>Fix: High CPU usage while idle: 1300% CPU with no indexing or background tasks</li>
+          <li>Fix: "Extract variable" automatically shadows existing variable with the same name</li>
+          <li>Fix: "Find usages" can't find struct in files loaded with <code>include!()</code></li>
+          <li>Fix: Improper syntax highlighting when using macros</li>
+          <li>Fix: Trailing slash incorrectly handled for members in Cargo.toml</li>
+          <li>Fix: False negative "Expected type did not match the received type" on yield/return in <code>gen</code> functions</li>
+          <li>Fix: False positive - Length of an array patttern cannot be used to infer the target type of <code>try_into</code></li>
+          <li>Fix: False positive "Trait `Debug` is not implemented for `Arc&lt;Mutex&lt;..&gt;&gt;`"</li>
+          <li>Fix: False positive "Value used after being moved" when using a variable named "kind" in <code>assert_eq!()</code></li>
+          <li>Fix: False positive "Method not found" in a nested <code>impl Trait</code> item</li>
+          <li>Fix: False positive "`self` imports are only allowed within a { } list" when using <code>use self::*;</code> glob import</li>
+          <li>Fix: False positive "The value for associated type Y (from trait B) must be provided" on an associated type bound inside <code>impl Trait</code></li>
+          <li>Fix: False positive "Unsafe code was used outside of an unsafe block" when reading a <code>safe static</code> from an <code>unsafe extern</code> block</li>
+          <li>Fix: False positive "Using mutable statics is only allowed inside unsafe blocks and functions" with raw borrow of a mutable static</li>
+          <li>Fix: False positive "Access to union field is unsafe" when assigning value to nested union field</li>
+          <li>Fix: False positive "Missing lifetime specifier" in macro arguments</li>
+          <li>Fix: False positive "Method not found in current scope for type" when using generic arguments in a pattern's path</li>
+          <li>Fix: False positive "patterns aren't allowed in functions without bodies" on mut parameter when using <code>#[async_trait]</code></li>
+        </ul>
+      </description>
+    </release>
     <release version="2026.3.1.1" date="2026-11-24">
       <url type="details">https://youtrack.jetbrains.com/articles/RUST-A-440</url>
       <description>
