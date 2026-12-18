@@ -45,7 +45,20 @@
   <releases>
     <release version="2026.3.3" date="2026-12-17">
       <url type="details">https://youtrack.jetbrains.com/articles/RUST-A-451</url>
-      <description></description>
+      <description>
+        <p>Changes in 2026.3.3:</p>
+        <ul>
+          <li>Feature: Introduce "debug" profile to the profile switcher</li>
+          <li>Fix: Cannot run <code>cargo run</code> configuration ("Access is allowed from Event Dispatch Thread (EDT) only" error)</li>
+          <li>Fix: Debugger on Windows shows a by-value struct parameter as "empty constant data" with Rust 1.99 and later</li>
+          <li>Fix: Editor freezes on typing a string literal with an escape sequence</li>
+          <li>Fix: Cannot expand macro with optional delimiter in group</li>
+          <li>Fix: <code>`$(,)?`</code> followed by <code>`$(, ...)*</code> in declarative macro fails to match when the separator is followed by more input</li>
+          <li>Fix: False positive "x is defined multiple times" when a type re-exported with <code>pub use</code> is imported next to a same-named derive macro</li>
+          <li>Fix: False positive "token does not match any rule" in macro call arguments</li>
+          <li>Fix: False positive "Unresolved method" on a <code>Self::A</code> value in an impl of a trait with a default <code>Rhs = Self`</code></li>
+        </ul>
+      </description>
     </release>
     <release version="2026.3.2" date="2026-12-08">
       <url type="details">https://youtrack.jetbrains.com/articles/RUST-A-448</url>
